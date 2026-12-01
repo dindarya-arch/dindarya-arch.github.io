@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#342116">
+  <title>Le Glaive, la Dîme et le Calame — Trois romans historiques | École Celtique</title>
+  <meta name="description" content="Trois romans historiques suivent Onias III, Onias IV et Hiram, de Jérusalem à Alexandrie. Une saga sur le pouvoir, la dette et la guerre du temps sacré.">
+  <meta name="author" content="Din d’Arya">
+  <link rel="canonical" href="https://ecole-celtique.fr/liber/">
+  <meta property="og:title" content="Le Glaive, la Dîme et le Calame — La saga d’Onias">
+  <meta property="og:description" content="Trois livres, de Jérusalem à Alexandrie : l’histoire romancée d’Onias, de la guerre du temps sacré et de la fin de l’éternel.">
+  <meta property="og:url" content="https://ecole-celtique.fr/liber/">
+  <meta property="og:type" content="book">
+  <meta property="og:site_name" content="École Celtique">
+  <meta property="og:image" content="https://ecole-celtique.fr/bandeau.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Le Glaive, la Dîme et le Calame — La saga d’Onias">
+  <meta name="twitter:description" content="Trois romans historiques sur Onias, le temps sacré et la dette sans terme.">
+  <meta name="twitter:image" content="https://ecole-celtique.fr/bandeau.jpg">
+  <link rel="stylesheet" href="/assets/site.css">
+  <style>
+    :root {
+      --liber-ink: #342116;
+      --liber-muted: #634b35;
+      --liber-paper: #f0dfb8;
+      --liber-paper-light: #f8edcf;
+      --liber-rule: #a77a3f;
+      --liber-red: #742d21;
+      --liber-gold: #b1833f;
+    }
+
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: #f5e9d1;
+      background:
+        radial-gradient(ellipse at 50% 25%, rgba(128, 77, 42, .42), transparent 58%),
+        linear-gradient(135deg, #24170f, #49301e 52%, #24170f);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+
+    #site-head .ec-nav {
+      padding-inline: max(1rem, calc((100% - 1120px) / 2));
+      color: var(--liber-ink);
+      background: rgba(240, 223, 184, .97);
+      border-color: rgba(126, 82, 37, .5);
+    }
+    #site-head .ec-nav a { color: var(--liber-ink); }
+    #site-head .ec-nav .nav-label { color: var(--liber-muted); }
+    #site-foot .ec-footer { color: #f5e9d1; border-color: rgba(240, 223, 184, .4); }
+    #site-foot .ec-footer a { color: #f0dfb8; }
+
+    .liber-main {
+      width: min(1120px, 100%);
+      margin: 0 auto;
+      padding: 2rem clamp(1rem, 3vw, 2.5rem) 4rem;
+    }
+
+    .scroll {
+      position: relative;
+      padding: 1.35rem 0;
+      filter: drop-shadow(0 22px 24px rgba(0, 0, 0, .38));
+    }
+
+    .scroll-roller {
+      position: relative;
+      z-index: 2;
+      height: 27px;
+      margin: 0 -12px;
+      border: 1px solid #6d4724;
+      border-radius: 50%;
+      background: linear-gradient(180deg, #d6ae6a 0%, #966233 22%, #6c421f 53%, #c09350 78%, #75451f 100%);
+      box-shadow: inset 0 2px 3px rgba(255,255,255,.35), inset 0 -3px 4px rgba(0,0,0,.4);
+    }
+
+    .scroll-roller::before,
+    .scroll-roller::after {
+      content: "";
+      position: absolute;
+      top: -4px;
+      width: 23px;
+      height: 33px;
+      border: 1px solid #75491f;
+      border-radius: 50%;
+      background: linear-gradient(90deg, #6d421d, #d2a35d 48%, #70431e);
+      box-shadow: 0 2px 4px rgba(0,0,0,.25);
+    }
+    .scroll-roller::before { left: -7px; }
+    .scroll-roller::after { right: -7px; }
+
+    .scroll-sheet {
+      position: relative;
+      margin: -2px 0;
+      padding: clamp(2rem, 6vw, 4.5rem) clamp(1.25rem, 7vw, 5.5rem);
+      color: var(--liber-ink);
+      background:
+        radial-gradient(ellipse at 18% 9%, rgba(255,255,255,.55), transparent 38%),
+        radial-gradient(ellipse at 84% 78%, rgba(157,111,53,.13), transparent 48%),
+        repeating-linear-gradient(0deg, rgba(91,61,28,.025) 0 1px, transparent 1px 5px),
+        linear-gradient(90deg, #cfad72 0, var(--liber-paper) 3%, var(--liber-paper-light) 50%, var(--liber-paper) 97%, #c8a265 100%);
+      border-left: 1px solid #ad844d;
+      border-right: 1px solid #ad844d;
+      box-shadow: inset 14px 0 22px rgba(86, 51, 22, .14), inset -14px 0 22px rgba(86, 51, 22, .14);
+      overflow: hidden;
+    }
+
+    .scroll-sheet::before {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(126, 82, 37, .42);
+      pointer-events: none;
+    }
+
+    .scroll-content { position: relative; z-index: 1; }
+    .scroll-heading { max-width: 760px; margin: 0 auto 2.4rem; text-align: center; }
+    .seal {
+      display: inline-grid;
+      place-items: center;
+      width: 58px;
+      height: 58px;
+      margin-bottom: 1rem;
+      border: 1px solid #793527;
+      border-radius: 50%;
+      color: #f5e6c6;
+      background: radial-gradient(circle at 35% 30%, #a34a34, #61251c 70%);
+      box-shadow: inset 0 0 0 4px rgba(240, 196, 128, .18), 0 3px 8px rgba(63, 31, 18, .24);
+      font-size: 1.4rem;
+    }
+    .kicker {
+      margin: 0 0 .6rem;
+      color: #6f4a27;
+      font-size: .76rem;
+      font-weight: 700;
+      letter-spacing: .19em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      margin-bottom: .6rem;
+      font-size: clamp(2rem, 5vw, 3.8rem);
+      font-weight: 500;
+      letter-spacing: .045em;
+      line-height: 1.07;
+      text-wrap: balance;
+    }
+    .subtitle {
+      margin-bottom: 1.45rem;
+      color: var(--liber-red);
+      font-size: clamp(1.1rem, 2.5vw, 1.55rem);
+      font-style: italic;
+      text-wrap: balance;
+    }
+    .opening {
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 1.07rem;
+      text-align: center;
+    }
+    .opening strong { color: var(--liber-red); }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin: 2rem 0;
+      color: #8e642f;
+      font-size: 1rem;
+      letter-spacing: .4em;
+    }
+    .ornament::before, .ornament::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--liber-rule)); }
+    .ornament::after { transform: scaleX(-1); }
+
+    .chronicle-title {
+      margin: 0 0 1.2rem;
+      color: #694522;
+      font-size: .78rem;
+      letter-spacing: .18em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+    .volumes {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+    .volume {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      padding: 1.25rem 1.2rem 1.15rem;
+      border: 1px solid rgba(132, 91, 42, .55);
+      border-top: 3px double #95672e;
+      background: rgba(255, 249, 226, .42);
+      box-shadow: 0 4px 12px rgba(85, 55, 24, .08);
+    }
+    .volume-number {
+      margin-bottom: .35rem;
+      color: #8a5a2c;
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .volume h3 {
+      margin-bottom: .3rem;
+      color: #3a2417;
+      font-size: 1.2rem;
+      line-height: 1.2;
+    }
+    .volume-title {
+      margin-bottom: .8rem;
+      color: var(--liber-red);
+      font-size: .95rem;
+      font-style: italic;
+    }
+    .volume p { margin-bottom: 1rem; font-size: .94rem; }
+    .volume-meta {
+      margin-top: auto;
+      padding-top: .75rem;
+      border-top: 1px solid rgba(132, 91, 42, .35);
+      color: var(--liber-muted);
+      font-size: .78rem;
+      letter-spacing: .04em;
+    }
+    .read-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      min-height: 44px;
+      margin-top: .8rem;
+      padding: .65rem .8rem;
+      border: 1px solid #7d3326;
+      color: #fff7e7;
+      background: #713025;
+      font-size: .87rem;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition: background .18s ease, transform .18s ease;
+    }
+    .read-link:hover { background: #54231c; transform: translateY(-1px); }
+    .read-link:focus-visible { outline: 3px solid #3a2417; outline-offset: 3px; }
+
+    .time-war {
+      margin: 2.2rem 0 0;
+      padding: 1.25rem 1.35rem;
+      border: 1px solid rgba(132, 91, 42, .5);
+      background: rgba(203, 169, 105, .17);
+    }
+    .time-war h2 {
+      margin-bottom: .5rem;
+      color: #5b3321;
+      font-size: 1.28rem;
+      text-align: center;
+    }
+    .time-war p { max-width: 760px; margin: 0 auto; text-align: center; }
+    .timeline {
+      display: flex;
+      justify-content: space-between;
+      gap: .75rem;
+      margin: 1.35rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline li {
+      flex: 1;
+      padding-top: .55rem;
+      border-top: 1px solid #936a37;
+      color: #5b432d;
+      font-size: .75rem;
+      text-align: center;
+    }
+    .timeline strong { display: block; color: #722f22; font-size: .9rem; }
+
+    .reader-note {
+      display: grid;
+      grid-template-columns: minmax(120px, .7fr) 2fr;
+      gap: 1.2rem;
+      align-items: start;
+      margin-top: 2rem;
+      padding-top: 1.3rem;
+      border-top: 1px solid rgba(132, 91, 42, .48);
+      color: #55402c;
+      font-size: .87rem;
+    }
+    .reader-note h2 {
+      margin: 0;
+      color: #6d3826;
+      font-size: .82rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .reader-note p { margin: 0; }
+    .scroll-footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .8rem;
+      margin-top: 1.3rem;
+      color: #6c543a;
+      font-size: .78rem;
+    }
+    .scroll-footer a { color: #6b2e22; }
+
+    @media (max-width: 760px) {
+      .volumes { grid-template-columns: 1fr; }
+      .volume { min-height: 0; }
+      .timeline { flex-direction: column; gap: .6rem; }
+      .timeline li { text-align: left; }
+      .reader-note { grid-template-columns: 1fr; gap: .5rem; }
+    }
+    @media (max-width: 420px) {
+      .liber-main { padding-inline: .8rem; }
+      .scroll-roller { margin-inline: -7px; }
+      .scroll-sheet { padding-inline: 1.15rem; }
+      .scroll-sheet::before { inset: 9px; }
+      h1 { font-size: 1.9rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+    @media print {
+      body { color: #21160e; background: white; }
+      .liber-main { max-width: none; padding: 0; }
+      .scroll { filter: none; }
+      .scroll-roller { display: none; }
+      .scroll-sheet { margin: 0; border: 1px solid #a77a3f; box-shadow: none; }
+      .read-link { color: #21160e; border-color: #21160e; background: transparent; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWorkSeries",
+    "name": "Le Glaive, la Dîme et le Calame",
+    "alternateName": "La saga d’Onias",
+    "url": "https://ecole-celtique.fr/liber/",
+    "inLanguage": "fr",
+    "author": { "@type": "Person", "name": "Din d’Arya" },
+    "publisher": { "@type": "Organization", "name": "École Celtique" },
+    "description": "Trois romans historiques autour d’Onias, de la dette, des empires et du temps sacré.",
+    "hasPart": [
+      { "@type": "Book", "name": "Liber I — Onias III : La grande refondation", "url": "https://ecole-celtique.fr/liber/Liber_I_Onias_III_v4_Hanno_clarifie_150dpi.pdf", "inLanguage": "fr" },
+      { "@type": "Book", "name": "Liber II — Onias IV : Comment la dette devint éternelle", "url": "https://ecole-celtique.fr/liber/Liber_II_Onias_IV_A5_150dpi.pdf", "inLanguage": "fr" },
+      { "@type": "Book", "name": "Liber III — Aristobule et le Sceau de la Septante", "url": "https://ecole-celtique.fr/liber/Liber_III_Aristobule_Hiram_A5_10_chapitres.pdf", "inLanguage": "fr" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="site-head" data-trail="Liber"></div>
+  <script src="/assets/head-frame.js"></script>
+
+  <main class="liber-main">
+    <div class="scroll">
+      <div class="scroll-roller" aria-hidden="true"></div>
+      <article class="scroll-sheet">
+        <div class="scroll-content">
+          <header class="scroll-heading">
+            <div class="seal" aria-hidden="true">✶</div>
+            <p class="kicker">Trois livres · Une fresque historique romancée</p>
+            <h1>Le Glaive, la Dîme et le Calame</h1>
+            <p class="subtitle">La saga d’Onias — la guerre du temps et la fin de l’éternel</p>
+            <p class="opening">
+              De Jérusalem à Alexandrie, puis de Léontopolis aux ruines du Temple, trois récits suivent une lignée sacerdotale prise dans la tourmente des royaumes. <strong>Qui peut compter le temps, le posséder — ou lui donner un terme&nbsp;?</strong>
+            </p>
+          </header>
+
+          <div class="ornament" aria-hidden="true">✦ ✧ ✦</div>
+          <h2 class="chronicle-title">Ouvrir les trois rouleaux</h2>
+
+          <section class="volumes" aria-label="Les trois volumes de la saga">
+            <article class="volume">
+              <p class="volume-number">Liber I · La grande refondation</p>
+              <h3>Onias III</h3>
+              <p class="volume-title">Le glaive, la dîme et le calame</p>
+              <p>
+                À Jérusalem, le grand prêtre Onias III tente de préserver l’équilibre ancien entre le Temple, la Loi et la cité. Les rivalités de cour, les comptes du sanctuaire et la lutte pour la grande prêtrise font vaciller cet ordre. Quand le pouvoir se retourne contre lui, l’exil devient le premier passage d’une mémoire que les puissants voudraient confisquer.
+              </p>
+              <p class="volume-meta">Jérusalem · Antioche · Alexandrie · de -201 à -170</p>
+              <a class="read-link" href="Liber_I_Onias_III_v4_Hanno_clarifie_150dpi.pdf" type="application/pdf">Lire le Liber I <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="volume">
+              <p class="volume-number">Liber II · Comment la dette devint éternelle</p>
+              <h3>Onias IV</h3>
+              <p class="volume-title">Le temps sacré contre le temps des empires</p>
+              <p>
+                Après le pillage du Temple, Onias IV trouve refuge en Égypte et fonde un sanctuaire à Léontopolis. Dans le roman, une autre bataille s’engage autour d’un rouleau sans titre&nbsp;: le calendrier du Jubilé et la remise des dettes peuvent-ils opposer une limite aux tributs, aux créanciers et aux rois&nbsp;?
+              </p>
+              <p class="volume-meta">Antioche · Alexandrie · Léontopolis · de -169 à -154</p>
+              <a class="read-link" href="Liber_II_Onias_IV_A5_150dpi.pdf" type="application/pdf">Lire le Liber II <span aria-hidden="true">↗</span></a>
+            </article>
+
+            <article class="volume">
+              <p class="volume-number">Liber III · Aristobule et le Sceau de la Septante</p>
+              <h3>Les rouleaux d’Hiram</h3>
+              <p class="volume-title">La mémoire survit-elle à la fin des royaumes&nbsp;?</p>
+              <p>
+                Hiram emporte trois rouleaux inachevés. De génération en génération, le récit suit leur transmission, la querelle des deux voies et la transformation d’une mémoire en texte. Le compte des 343 années conduit jusqu’à la fermeture du sanctuaire de Léontopolis en 73&nbsp;; l’épilogue, en 95, interroge ce qui demeure quand l’éternité promise se fissure.
+              </p>
+              <p class="volume-meta">De -154 à 95 · Aristobule · Hiram · le nombre des années</p>
+              <a class="read-link" href="Liber_III_Aristobule_Hiram_A5_10_chapitres.pdf" type="application/pdf">Lire le Liber III <span aria-hidden="true">↗</span></a>
+            </article>
+          </section>
+
+          <section class="time-war" aria-labelledby="time-war-title">
+            <h2 id="time-war-title">La guerre du temps</h2>
+            <p>
+              Au fil de la saga, deux mesures s’affrontent&nbsp;: le temps cyclique, où reviennent le repos de la terre et la remise des dettes, et la durée sans terme que les empires inscrivent dans leurs comptes. La dette se prétend éternelle. Le rouleau lui répond par le retour — et par la question de sa fin.
+            </p>
+            <ol class="timeline" aria-label="Repères narratifs de la saga">
+              <li><strong>-201</strong>La refondation</li>
+              <li><strong>-169</strong>Le Temple pillé</li>
+              <li><strong>-154</strong>Les trois rouleaux</li>
+              <li><strong>73</strong>La fermeture de Léontopolis</li>
+              <li><strong>95</strong>Le nombre amputé</li>
+            </ol>
+          </section>
+
+          <aside class="reader-note" aria-labelledby="reader-note-title">
+            <h2 id="reader-note-title">Note au lecteur</h2>
+            <p>
+              Ces volumes sont des romans historiques. Ils s’appuient sur une trame antique, mais distinguent dans leurs notes les faits attestés, les interprétations discutées et les reconstructions propres au récit. Les personnages, dialogues et transmissions inventés appartiennent à la fiction et ne sont pas présentés comme des faits établis.
+            </p>
+          </aside>
+
+          <footer class="scroll-footer">
+            <span>École Celtique · Din d’Arya</span>
+            <a href="/">Retour à l’accueil</a>
+          </footer>
+        </div>
+      </article>
+      <div class="scroll-roller" aria-hidden="true"></div>
+    </div>
+  </main>
+
+  <div id="site-foot"></div>
+</body>
+</html>
